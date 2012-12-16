@@ -1,6 +1,3 @@
-Структура карты NFK MAP
-----------
-
 1. **Header карты**
  
  <pre>
@@ -123,7 +120,7 @@
     end;
 
 
-P.S. Вышеприведенный код взят из [исходников NFK Radiant](https://bitbucket.org/pqr/nfk-r2/src/37dd3fe7e9f8ec819d68baa9d595f049ff82de57/EDITOR/radiant040/Unit1.pas) (редактор карт)
+P.S. Вышеприведенный код взят из [исходников](https://bitbucket.org/pqr/nfk-r2/src/37dd3fe7e9f8ec819d68baa9d595f049ff82de57/EDITOR/radiant040/Unit1.pas) NFK Radiant (редактор карт)
 
 Так же, [Radiant](http://naphy.narod.ru/files/neoff_radiant.rar) поможет при проверке на соответствие всех значений и объектов на карте.
 
