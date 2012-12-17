@@ -37,13 +37,13 @@
  (байты выравнивания появляются из-за того, что тип record, а не packed record)
  	 
  <pre>
- 	ddd : array[0..255] of TMAPOBJV2;       // массив специальных объектов
+ 	ddd : array[0..255] of TMAPOBJV2;						// массив специальных объектов
 
  	type TMAPOBJ2 = record
- 		active : boolean; // 1 байт + 1 байт выравнивания(ignore)
- 		x,y,lenght,dir,wait : word; // каждый по 2 байта
- 		targetname,target,orient,nowanim,special : word; // каждый по 2 байта
- 		objtype : byte; // 1 байт + 1 байт выравнивания(ignore)
+ 		active : boolean;									// 1 байт + 1 байт выравнивания(ignore)
+ 		x,y,lenght,dir,wait : word;							// каждый по 2 байта
+ 		targetname,target,orient,nowanim,special : word;	// каждый по 2 байта
+ 		objtype : byte;										// 1 байт + 1 байт выравнивания(ignore)
  	end;
  
  
@@ -55,14 +55,14 @@
  
  <pre>
  	type TMapEntry = packed record
- 		EntryType : string[3]; // 3 байта + 1 байт перед строкой 0x03(ignore)
- 		DataSize : longint; // 4 байта
- 		Reserved1 : byte; // 1 байт
- 		Reserved2 : word; // 2 байта
- 		Reserved3 : integer; // 4 байта
- 		Reserved4 : longint; // 4 байта
- 		Reserved5 : cardinal; // 4 байта
- 		Reserved6 : boolean; // 1 байт (значение 0 или 1)
+ 		EntryType : string[3];				// 3 байта + 1 байт перед строкой 0x03(ignore)
+ 		DataSize : longint;					// 4 байта
+ 		Reserved1 : byte;					// 1 байт
+ 		Reserved2 : word;					// 2 байта
+ 		Reserved3 : integer;				// 4 байта
+ 		Reserved4 : longint;				// 4 байта
+ 		Reserved5 : cardinal;				// 4 байта
+ 		Reserved6 : boolean;				// 1 байт (значение 0 или 1)
  	end;
  </pre>
  
@@ -70,7 +70,7 @@
 <ul>
  * Reserved5 - флаг, означающий прозрачность фона палитры (например, можно делать овальный брик)
  * Reserved6 - цвет фона, который должен быть прозрачным
- * DataSize - размер байтов, которые необходимо считать далее
+ * DataSize - размер байт, которые необходимо считать далее
 </ul>
 
  Сразу после палитры находится сама картинка, запакованная BZip - необходимо считать все байты размером DataSize, затем распаковать данные.
@@ -82,9 +82,9 @@
  
  <pre>
  	Type TLocationText = Packed Record
- 		Enabled : boolean; // 1 байт
- 		X, Y : byte; // по 1 байту
- 		Text : String [64]; // 64 байта + 1 байт перед строкой, обозначающий количество байт, которые нужно считать после него (это и будет заголовок локации, а остальной текст до 64 байт является мусором)
+ 		Enabled : boolean;					// 1 байт
+ 		X, Y : byte;						// по 1 байту
+ 		Text : String [64];					// 64 байта + 1 байт перед строкой, обозначающий количество байт, которые нужно считать после него (это и будет заголовок локации, а остальной текст до 64 байт является мусором)
  	end;
  </pre>
  	
